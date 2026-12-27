@@ -1,0 +1,9 @@
+{
+  "company": "Registration example",
+  "filings": [
+    { "id": "previous", "form": "Accounts", "filed": "2023-10-29", "financial_year": "2022-23", "unit": "crores", "revenue": 6.38, "profit": 0.54 },
+    { "id": "flagged", "form": "Accounts", "filed": "2024-10-30", "financial_year": "2023-24", "unit": "lakhs", "revenue": 8.91, "profit": 0.77 },
+    { "id": "next", "form": "Accounts", "filed": "2025-10-30", "financial_year": "2024-25", "unit": "lakhs", "revenue": 1124.6, "profit": 102.3 },
+    { "id": "registration", "form": "Loan registered", "filed": "2024-01-20", "financial_year": null, "lender": "Sample Bank", "amount_inr": 12000000 }
+  ]
+}

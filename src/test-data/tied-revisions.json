@@ -1,0 +1,8 @@
+{
+  "company": "Revision example",
+  "filings": [
+    { "id": "original", "form": "Accounts", "financial_year": "2021-22", "filed": "2022-10-27", "unit": "lakhs", "revenue": 402.9, "profit": 31.5 },
+    { "id": "revision-A", "form": "Accounts", "financial_year": "2021-22", "filed": "2022-12-15", "unit": "lakhs", "revenue": 412.9, "profit": 29.8, "note": "Revised" },
+    { "id": "revision-B", "form": "Accounts", "financial_year": "2021-22", "filed": "15/12/2022", "unit": "lakhs", "revenue": 480, "profit": 36, "note": "Revised" }
+  ]
+}
